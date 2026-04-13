@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 resource "aws_security_group" "this" {
   name        = "${var.instance_name}-sg"
   description = "Security group for ${var.instance_name}"
@@ -39,5 +40,15 @@ resource "aws_instance" "this" {
 
   tags = merge(var.tags, {
     Name = var.instance_name
+=======
+resource "aws_subnet" "this" {
+  vpc_id                  = var.vpc_id
+  cidr_block              = var.cidr_block
+  availability_zone       = var.availability_zone
+  map_public_ip_on_launch = var.is_public
+
+  tags = merge(var.tags, {
+    Name = var.subnet_name
+>>>>>>> 06f57da (Added Terraform Subnet module)
   })
 }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 output "instance_id" {
   description = "ID of the EC2 instance"
   value       = aws_instance.this.id
@@ -11,4 +12,9 @@ output "public_ip" {
 output "security_group_id" {
   description = "ID of the security group attached to the instance"
   value       = aws_security_group.this.id
+=======
+output "subnet_id" {
+  description = "The ID of the created subnet"
+  value       = aws_subnet.this.id
+>>>>>>> 06f57da (Added Terraform Subnet module)
 }
